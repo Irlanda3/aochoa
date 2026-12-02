@@ -8,7 +8,7 @@ about:
   links:
     - icon: envelope
       text: Email
-      href: anayeli.ochoa@ucdenver.edu
+      href: "mailto:anayeli.ochoa@ucdenver.edu"
     - icon: github
       text: GitHub
       href: https://github.com/Irlanda3
