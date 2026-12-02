@@ -16,4 +16,4 @@ I enjoy learning about programming, artificial intelligence, and new technologie
 
 ## My Travel Adventures
 
-![](travel.png){width=60%}
+![](travel.jpg){width=30%}
