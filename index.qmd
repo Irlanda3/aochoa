@@ -1,11 +1,37 @@
 ---
-title: "Anayeli Ochoa Rodriguez"
+title: "Anayeli Ochoa"
+subtitle: "Data Science | Mathematics"
+image: profile.jpg
+toc: false
+about:
+  template: jolla
+  links:
+    - icon: envelope
+      text: Email
+      href: anayeli.ochoa@ucdenver.edu
+    - icon: github
+      text: GitHub
+      href: https://github.com/Irlanda3
 ---
 
-This is a Quarto website.
+I am a Data Science student at the University of Colorado Denver with a Bachelor's degree in Mathematics.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+My interests include machine learning, statistical research, aerospace data analysis, energy systems, GIS, and remote sensing.
 
-```{r}
-1 + 20
-```
+This website showcases my academic projects, technical skills, and professional experience.
+
+## Skills
+
+ Programming: Python, R, SQL, and JavaScript.
+ Exploratory Data Analysis (EDA).
+ Machine Learning and Statistical Analysis.
+ Data Visualization using Tableau and Matplotlib.
+ GIS and Remote Sensing.
+
+## Education
+
+ B.S. in Data Science - University of Colorado Denver (In Progress).
+ B.S. in Mathematics - Metropolitan State University of Denver.
+ Concentration in Geography.
+ Relevant Coursework: Applied Regression Analysis, Data Wrangling and Visualization, GIS Programming, and Remote Sensing.
+

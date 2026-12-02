@@ -2,15 +2,57 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "aochoa",
+    "title": "Anayeli Ochoa",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 20\n\n[1] 21"
+    "text": "I am a Data Science student at the University of Colorado Denver with a Bachelor’s degree in Mathematics.\nMy interests include machine learning, statistical research, aerospace data analysis, energy systems, GIS, and remote sensing.\nThis website showcases my academic projects, technical skills, and professional experience."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Anayeli Ochoa",
+    "section": "Skills",
+    "text": "Skills\nProgramming: Python, R, SQL, and JavaScript. Exploratory Data Analysis (EDA). Machine Learning and Statistical Analysis. Data Visualization using Tableau and Matplotlib. GIS and Remote Sensing."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Anayeli Ochoa",
+    "section": "Education",
+    "text": "Education\nB.S. in Data Science - University of Colorado Denver (In Progress). B.S. in Mathematics - Metropolitan State University of Denver. Concentration in Geography. Relevant Coursework: Applied Regression Analysis, Data Wrangling and Visualization, GIS Programming, and Remote Sensing."
+  },
+  {
+    "objectID": "Hobbies.html",
+    "href": "Hobbies.html",
+    "title": "Hobbies",
     "section": "",
-    "text": "About this site\n\n1 + 10\n\n[1] 11"
+    "text": "I enjoy traveling because I like exploring new places, learning about different cultures, and visiting historical sites."
+  },
+  {
+    "objectID": "Hobbies.html#traveling",
+    "href": "Hobbies.html#traveling",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I enjoy traveling because I like exploring new places, learning about different cultures, and visiting historical sites."
+  },
+  {
+    "objectID": "Hobbies.html#photography",
+    "href": "Hobbies.html#photography",
+    "title": "Hobbies",
+    "section": "Photography",
+    "text": "Photography\nI enjoy taking pictures of landscapes, architecture, and interesting places. Photography helps me capture special moments and memories."
+  },
+  {
+    "objectID": "Hobbies.html#learning-new-technologies",
+    "href": "Hobbies.html#learning-new-technologies",
+    "title": "Hobbies",
+    "section": "Learning New Technologies",
+    "text": "Learning New Technologies\nI enjoy learning about programming, artificial intelligence, and new technologies. I like challenging myself and developing new skills in my free time."
+  },
+  {
+    "objectID": "Hobbies.html#my-travel-adventures",
+    "href": "Hobbies.html#my-travel-adventures",
+    "title": "Hobbies",
+    "section": "My Travel Adventures",
+    "text": "My Travel Adventures"
   }
 ]

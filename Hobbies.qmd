@@ -1,0 +1,19 @@
+---
+title: "Hobbies"
+---
+
+## Traveling
+
+I enjoy traveling because I like exploring new places, learning about different cultures, and visiting historical sites.
+
+## Photography
+
+I enjoy taking pictures of landscapes, architecture, and interesting places. Photography helps me capture special moments and memories.
+
+## Learning New Technologies
+
+I enjoy learning about programming, artificial intelligence, and new technologies. I like challenging myself and developing new skills in my free time.
+
+## My Travel Adventures
+
+![](travel.png){width=60%}
